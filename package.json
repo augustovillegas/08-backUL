@@ -20,16 +20,29 @@
     "cors": "^2.8.6",
     "dotenv": "^16.6.1",
     "exceljs": "^4.4.0",
-    "express": "^4.22.2",
+    "express": "^4.22.3",
     "express-fileupload": "^1.5.2",
     "express-rate-limit": "^8.6.1",
     "express-validator": "^7.3.2",
     "helmet": "^8.3.0",
     "jsonwebtoken": "^9.0.3",
-    "mongoose": "^8.24.2",
-    "nodemailer": "^6.10.1",
+    "mongoose": "^9.13.4",
+    "nodemailer": "^10.1.4",
     "nodemon": "^3.1.14",
     "resend": "^4.8.0",
-    "uuidv4": "^6.2.13"
+    "uuid": "^11.1.1"
+  },
+  "resolutions": {
+    "exceljs/archiver": "^7.0.1",
+    "exceljs/unzipper": "^0.12.5",
+    "**/archiver-utils/glob": "^14.0.6",
+    "cross-spawn": "^7.1.1",
+    "exceljs/uuid": "^11.1.1",
+    "exceljs/tmp": "^0.2.6",
+    "qs": "^6.16.1",
+    "nodemon/minimatch": "^11.0.8"
+  },
+  "engines": {
+    "node": ">=20.19.0"
   }
 }
